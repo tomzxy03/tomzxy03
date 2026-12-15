@@ -1,0 +1,10 @@
+{
+  "name": "profile-metrics",
+  "private": true,
+  "description": "Generates animated SVG metrics for the GitHub profile README",
+  "scripts": {
+    "build": "node scripts/generate.js",
+    "build:mock": "MOCK=1 node scripts/generate.js"
+  },
+  "engines": { "node": ">=20" }
+}

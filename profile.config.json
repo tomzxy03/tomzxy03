@@ -1,0 +1,14 @@
+{
+  "username": "tomzxy03",
+  "name": "Tom",
+  "eyebrow": "BACKEND  ·  AI & RAG SYSTEMS",
+  "taglines": [
+    "Backend engineering with Spring Boot & FastAPI",
+    "Building AI assistants powered by RAG",
+    "Hybrid search on PostgreSQL + pgvector",
+    "I learn by building and experimenting"
+  ],
+  "footer": "Thanks for stopping by — let’s build something useful.",
+  "excludeRepos": ["tomzxy03"],
+  "recentRepoCount": 4
+}

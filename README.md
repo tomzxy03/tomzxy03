@@ -55,7 +55,7 @@ I like seeing how the pieces fit together — from **database design** and **API
 </picture>
 
 <!--UPDATED:START-->
-<sub>Auto-updated by GitHub Actions</sub>
+<sub>Auto-updated 2026-12-15 (UTC) by GitHub Actions</sub>
 <!--UPDATED:END-->
 
 </div>
@@ -96,6 +96,12 @@ flowchart LR
 ## 🔭 Recently active
 
 <!--RECENT:START-->
+| Repository | About | Language | ★ | Last push |
+| --- | --- | --- | ---: | --- |
+| [**fbu_chat_rag**](https://github.com/tomzxy03/fbu_chat_rag) | AI-powered university assistant built with RAG to help students and faculty search university regulations, announcements, academic information, and documents using natural language. | Java | 0 | 2026-08-17 |
+| [**bussystem**](https://github.com/tomzxy03/bussystem) | — | Java | 0 | 2026-05-03 |
+| [**webquiz**](https://github.com/tomzxy03/webquiz) | A web quiz make using Java, contribute management, examine quiz, create class for groups | Java | 0 | 2026-04-06 |
+| [**nixos-dotfiles**](https://github.com/tomzxy03/nixos-dotfiles) | — | Python | 0 | 2025-06-20 |
 <!--RECENT:END-->
 
 <div align="center"><img src="./assets/divider.svg" width="60%" alt="" /></div>

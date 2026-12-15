@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Hi, I’m Tom — Backend & AI/RAG developer" width="100%" />
+<img src="./assets/header.svg" alt="Hi, I’m Tomzxy — Backend & AI/RAG developer" width="100%" />
 
 <a href="https://github.com/tomzxy03/fbu_chat_rag"><img alt="Featured project" src="https://img.shields.io/badge/Featured-FBU%20Chat-58a6ff?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="https://chat.bustomzxy.org"><img alt="Live demo" src="https://img.shields.io/badge/Live%20demo-online-3fb950?style=for-the-badge&logo=docker&logoColor=white" /></a>
